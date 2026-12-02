@@ -11912,6 +11912,31 @@
         "Neo Lonne": 13,
         "Olivia Sorstrommen Vestre": 14
       }
+    },
+    "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36569": {
+      "season": "2026/2027",
+      "name": "Jarliga 2026/27 #16",
+      "date": "2026-11-25",
+      "url": "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36569",
+      "participants": 14,
+      "winner": "Andreas Fjermestad",
+      "winner_points": 100,
+      "results": {
+        "Andreas Fjermestad": 1,
+        "Amund Risa Fylling": 2,
+        "Sinus Moberg": 3,
+        "Sille Moberg": 4,
+        "Ruben Nesse Haland": 5,
+        "Sondre Schulze Stapnes": 6,
+        "Alex Lauritsen": 7,
+        "Emil Bjondal Lonne": 8,
+        "Mamadou Yero Bah": 9,
+        "Neo Lonne": 10,
+        "Sondre Engelsvoll": 11,
+        "Olivia Sorstrommen Vestre": 12,
+        "Adam Menyar Abusagfa": 13,
+        "Tollak Nesse Haland": 14
+      }
     }
   }
 }
