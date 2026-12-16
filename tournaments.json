@@ -11964,6 +11964,32 @@
         "Petter Engelsvoll": 15,
         "Tollak Nesse Haland": 16
       }
+    },
+    "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36619": {
+      "season": "2026/2027",
+      "name": "Kretsmesterskap Jaeren 2026",
+      "date": "2026-12-12",
+      "url": "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36619",
+      "participants": 15,
+      "winner": "Magnus Klippen",
+      "winner_points": 100,
+      "results": {
+        "Magnus Klippen": 1,
+        "Oystein Klippen": 2,
+        "Andreas Fjermestad": 3,
+        "Amund Risa Fylling": 4,
+        "Sinus Moberg": 5,
+        "Ane Skadsem": 6,
+        "Ruben Nesse Haland": 7,
+        "Kristin Fjermestad": 8,
+        "Jonas Bolstad": 9,
+        "Sondre Schulze Stapnes": 10,
+        "Sille Moberg": 11,
+        "Mamadou Yero Bah": 12,
+        "Adam Menyar Abusagfa": 13,
+        "Yousef Menyar Abusagfa": 14,
+        "Tollak Nesse Haland": 15
+      }
     }
   }
 }
