@@ -11990,6 +11990,37 @@
         "Yousef Menyar Abusagfa": 14,
         "Tollak Nesse Haland": 15
       }
+    },
+    "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36638": {
+      "season": "2026/2027",
+      "name": "Jarliga 2026/27 #18",
+      "date": "2026-12-09",
+      "url": "https://stiga.trefik.cz/ithf/ranking/tournament.aspx?id=36638",
+      "participants": 20,
+      "winner": "Magnus Klippen",
+      "winner_points": 100,
+      "results": {
+        "Magnus Klippen": 1,
+        "Sinus Moberg": 2,
+        "Oystein Klippen": 3,
+        "Andreas Fjermestad": 4,
+        "Benjamin Nygard": 5,
+        "Ruben Nesse Haland": 6,
+        "Sondre Schulze Stapnes": 7,
+        "Emil Bjondal Lonne": 8,
+        "Sille Moberg": 9,
+        "Nicolas Trae": 10,
+        "Sondre Engelsvoll": 11,
+        "Mamadou Yero Bah": 12,
+        "Olander Stangeland": 13,
+        "Adam Menyar Abusagfa": 14,
+        "Neo Lonne": 15,
+        "Petter Engelsvoll": 16,
+        "Theo Amdal": 17,
+        "Beatrice Vaitkute": 18,
+        "Yousef Menyar Abusagfa": 19,
+        "Tollak Nesse Haland": 20
+      }
     }
   }
 }
